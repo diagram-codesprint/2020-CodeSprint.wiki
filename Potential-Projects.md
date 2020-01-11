@@ -4,4 +4,4 @@ Below is a list of potential code sprint projects.  Feel free to add any additio
 * [Jupyter Lab/notebook](https://github.com/jupyterlab/jupyterlab) 
 * Improve Accessibility of Benetech's new [videos wordpress website](videos.benetech.org)
 * [Extended Image Descriptions Library](https://github.com/diagram-codesprint/ExtendedImageDescriptions)
-* [Accessible Math Sketchpad]()
+* [Accessible Math Sketchpad](https://github.com/diagram-codesprint/2020-CodeSprint/tree/master/Accessible%20Sketchpad)
