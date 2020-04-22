@@ -6,10 +6,11 @@ Let's use this to plan this years codeSprint.
 * ETS
 * DIAGRAM Center
 
-## Sponsors
-* ETS (venue, wifi, lodging(?), prizes(?))
-* DIAGRAM Center (Help pay for food/lodging/airfare for select participants / staff)
+## Sponsors (What would they be sponsoring for a virtual event?)
+* ETS 
+* DIAGRAM Center 
 * Microsoft (?)
+* Others?
 
 ## Location
 * Virtual
@@ -39,6 +40,12 @@ Note: May 21st (Thursday) (Global Accessibility Awareness day)
 * DIAGRAM Center Developers
 * Evan Yamanishi (W.W. Norton)
 * Publishers (Macmillan, ...)
+*
+
 ## Prizes
 
+## Projects
+* DIAGRAM Code Repository
+* Progressive Enhancement of Extended Image Descriptions
+* Discord Accessibility
 
