@@ -1,11 +1,10 @@
-# 2020 CodeSprint Planning
+# 2020 Virtual CodeSprint Planning
 
 Let's use this to plan this years codeSprint.
 
 ## Partners
 * ETS
 * DIAGRAM Center
-* PEAT (?)
 
 ## Sponsors
 * ETS (venue, wifi, lodging(?), prizes(?))
@@ -13,19 +12,19 @@ Let's use this to plan this years codeSprint.
 * Microsoft (?)
 
 ## Location
-* ETS Headquarters
+* Virtual
 
 ## Dates
 Note: May 21st (Thursday) (Global Accessibility Awareness day)
 
-* May 20-22 (Wed-Fri)
-* May 22-24 (Fri-Sun)
+* June ??
 
-## Invitees we would help pay to attend
+## Invitees 
 * Sina Bahram
 * Neil Soiffer
 * Volker Sorge
-* Derek Riemer (?)
+* Markku Hakkinen
+* 
 
 ## Benetech Staff
 * Charles LaPierre
@@ -40,11 +39,6 @@ Note: May 21st (Thursday) (Global Accessibility Awareness day)
 * DIAGRAM Center Developers
 * Evan Yamanishi (W.W. Norton)
 * Publishers (Macmillan, ...)
-
-## Housing
-
-## Food
-
 ## Prizes
 
 
