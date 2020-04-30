@@ -45,7 +45,11 @@ Note: May 21st (Thursday) (Global Accessibility Awareness day)
 ## Prizes
 
 ## Projects
+* Jupyter Lab/notebook ??
 * DIAGRAM Code Repository
 * Progressive Enhancement of Extended Image Descriptions
 * Discord Accessibility
+* Improve Accessibility of Benetech's new videos wordpress website
+* Accessible Math Sketchpad
+* Accessible Survey Logic
 
