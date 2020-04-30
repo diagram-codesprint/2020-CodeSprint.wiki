@@ -14,6 +14,8 @@ Let's use this to plan this years codeSprint.
 
 ## Location
 * Virtual
+* Virtual Reception 
+
 
 ## Dates
 Note: May 21st (Thursday) (Global Accessibility Awareness day)
