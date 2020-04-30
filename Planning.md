@@ -42,7 +42,14 @@ Note: May 21st (Thursday) (Global Accessibility Awareness day)
 * Publishers (Macmillan, ...)
 *
 
-## Prizes
+## Prizes 
+* Gift Cards (virtual)
+
+## Judges
+
+* Jim F.
+* Ted Drake
+
 
 ## Projects
 * DIAGRAM Code Repository
