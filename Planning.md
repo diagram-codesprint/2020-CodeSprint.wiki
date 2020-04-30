@@ -49,7 +49,7 @@ Note: May 21st (Thursday) (Global Accessibility Awareness day)
 
 ## Judges
 
-* Jim F.
+* Jim Fruchterman
 * Ted Drake
 
 
