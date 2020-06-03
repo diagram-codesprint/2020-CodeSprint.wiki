@@ -18,20 +18,8 @@ Let's use this to plan this years codeSprint.
 
 
 ## Dates
-Note: May 21st (Thursday) (Global Accessibility Awareness day)
+Note: June 10, 11, 12
 
-* June ??
-
-## Invitees 
-* Sina Bahram
-* Neil Soiffer
-* Volker Sorge
-* Markku Hakkinen
-* Princeton University Students
-* DIAGRAM Center Developers
-* Evan Yamanishi (W.W. Norton)
-* Publishers (Macmillan, ...)
-*
 
 ## Benetech Staff
 * Charles LaPierre
@@ -44,7 +32,7 @@ Note: May 21st (Thursday) (Global Accessibility Awareness day)
 ## Prizes 
 * Gift Cards (virtual)
 
-## Judges
+## Judges (Not going to try to make this happen)
 
 * Jim Fruchterman
 * Ted Drake
@@ -58,6 +46,8 @@ Note: May 21st (Thursday) (Global Accessibility Awareness day)
 * Accessible Survey Logic
 * Automate the Image Description/tactile/3D Decision Tree
 * Accessible authoring tool take text and add speech styling for SSML & Hear (ie. Benespeak)
+* Accessible Gaming - Quorum
+* Imageshare Collections
 
 
 
