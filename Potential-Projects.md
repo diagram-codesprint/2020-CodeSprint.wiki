@@ -1,7 +1,7 @@
 Below is a list of potential code sprint projects.  Feel free to add any additional ideas you have and if there is an existing GitHub repository please link to that as well.
 
 # Potential Projects
-* Improve Accessibility of Benetech's new [videos wordpress website](videos.benetech.org)
+* Improve Accessibility of Benetech's new [videos wordpress website](http://videos.benetech.org)
 * [Progressive Enhancement of Extended Image Descriptions](https://github.com/sh0ji/image-details)
 * [Accessible Math Sketchpad](https://github.com/diagram-codesprint/2020-CodeSprint/tree/master/Accessible%20Sketchpad)
 * [Accessible Survey Logic](https://github.com/diagram-codesprint/2020-CodeSprint/tree/master/Accessible%20SurveyLogic)
